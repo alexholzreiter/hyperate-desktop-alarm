@@ -1,0 +1,65 @@
+{
+  "id": "desktop-alarm",
+  "name": "Desktop Alarm",
+  "version": "0.4.1",
+  "description": "Roter Leuchtrand ab deiner Pulsgrenze, über den ganzen Bildschirm; Klicks gehen immer durch.",
+  "author": "Woodryda",
+  "permissions": [
+    "heartRate",
+    "overlay"
+  ],
+  "network": [],
+  "settings": [
+    {
+      "key": "limit",
+      "type": "number",
+      "label": "Alarm ab (BPM)",
+      "default": 120,
+      "min": 30,
+      "max": 240,
+      "help": "Ab diesem Puls leuchtet der Rand. Das Overlay muss eingeschaltet sein. Zum Ausprobieren: Testen › „Durch die Zonen“ (geht bis 185 BPM); „Puls steigt“ reicht nur, wenn die Grenze unter etwa 105 liegt."
+    },
+    {
+      "key": "margin",
+      "type": "number",
+      "label": "Abstand zum Ausschalten (BPM)",
+      "default": 5,
+      "min": 1,
+      "max": 30,
+      "help": "Bei Grenze 120 und Abstand 5 geht der Alarm bei 115 BPM aus. Verhindert Flackern an der Grenze."
+    },
+    {
+      "key": "edgeWidth",
+      "type": "number",
+      "label": "Randbreite (%)",
+      "default": 7,
+      "min": 1,
+      "max": 20,
+      "help": "Anteil der kürzeren Bildschirmseite. Die Bildschirmmitte bleibt frei."
+    },
+    {
+      "key": "brightness",
+      "type": "number",
+      "label": "Helligkeit (%)",
+      "default": 85,
+      "min": 10,
+      "max": 100
+    },
+    {
+      "key": "pulse",
+      "type": "toggle",
+      "label": "Sanft pulsieren",
+      "default": true
+    },
+    {
+      "key": "test",
+      "type": "toggle",
+      "label": "Testen: Rand sofort zeigen",
+      "default": false,
+      "help": "Zeigt den Rand ohne Pulsdaten, solange das Overlay an ist. Danach wieder ausschalten."
+    }
+  ],
+  "overlay": {
+    "mode": "screen"
+  }
+}
