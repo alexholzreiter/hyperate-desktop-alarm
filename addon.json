@@ -1,7 +1,7 @@
 {
   "id": "desktop-alarm",
   "name": "Desktop Alarm",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Roter Leuchtrand ab deiner Pulsgrenze, über den ganzen Bildschirm; Klicks gehen immer durch.",
   "author": "Woodryda",
   "permissions": [
